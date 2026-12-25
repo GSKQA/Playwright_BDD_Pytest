@@ -4,6 +4,8 @@ Step 1 : Install Python & Pycharm Step 2 : Install plugins and modules in requir
 
 Note : If you need training on Playwright+Python then please join below groups please
 
-**👉 Training Group**: https://chat.whatsapp.com/IIAl71rqLsqJP3anR8fyj4 **👉 Job Updates:** https://whatsapp.com/channel/0029VbEeLfk2kNFvxfMYW50l
+**👉 Training Group**: https://chat.whatsapp.com/IIAl71rqLsqJP3anR8fyj4 
+
+**👉 Job Updates:** https://whatsapp.com/channel/0029VbEeLfk2kNFvxfMYW50l
 
 **Clone to Repo** : https://github.com/GSKQA/Playwright_BDD_Pytest.git
