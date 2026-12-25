@@ -1,0 +1,9 @@
+playwright
+pytest
+pytest-html
+pandas
+openpyxl
+pytest-xdist
+python-dotenv
+behave
+pytest-bdd

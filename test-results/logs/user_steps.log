@@ -1,0 +1,1433 @@
+2026-12-23 21:49:32 - user_steps - INFO - Duplicate User - 'duplicateUser20261223214923_055192' - created successfully
+2026-12-23 21:49:32 - user_steps - INFO - User - 'SBI_120261223214923_055131' - created successfully
+2026-12-23 21:49:32 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261223214923_055131
+2026-12-23 21:49:39 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261223214923_055192'
+2026-12-23 21:49:39 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261223214923_055192
+2026-12-23 21:49:52 - user_steps - ERROR - Function: verify_error_msg_without_data - Failed to verify error message for user creation without mandatory fields for the user - 'None'. Reason: Failed to create the user - 'None' or unexpected behavior occurred
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\user_steps.py", line 139, in verify_error_msg_without_data
+    raise AssertionError(msg)
+AssertionError: Failed to create the user - 'None' or unexpected behavior occurred
+2026-12-23 21:51:57 - user_steps - INFO - User - 'SBI_120261223215148_937838' - created successfully
+2026-12-23 21:51:57 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261223215148_937838
+2026-12-23 21:51:57 - user_steps - INFO - Duplicate User - 'duplicateUser20261223215148_894524' - created successfully
+2026-12-23 21:52:05 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261223215148_894524'
+2026-12-23 21:52:05 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261223215148_894524
+2026-12-23 21:52:17 - user_steps - ERROR - Function: verify_error_msg_without_data - Failed to verify error message for user creation without mandatory fields for the user - 'None'. Reason: Failed to create the user - 'None' or unexpected behavior occurred
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\user_steps.py", line 139, in verify_error_msg_without_data
+    raise AssertionError(msg)
+AssertionError: Failed to create the user - 'None' or unexpected behavior occurred
+2026-12-23 21:55:17 - user_steps - INFO - User - 'SBI_120261223215508_413468' - created successfully
+2026-12-23 21:55:17 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261223215508_413468
+2026-12-23 21:55:17 - user_steps - INFO - Duplicate User - 'duplicateUser20261223215508_429011' - created successfully
+2026-12-23 21:55:25 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261223215508_429011'
+2026-12-23 21:55:25 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261223215508_429011
+2026-12-23 21:55:37 - user_steps - ERROR - Function: verify_error_msg_without_data - Failed to verify error message for user creation without mandatory fields for the user - 'None'. Reason: Failed to create the user - 'None' or unexpected behavior occurred
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\user_steps.py", line 139, in verify_error_msg_without_data
+    raise AssertionError(msg)
+AssertionError: Failed to create the user - 'None' or unexpected behavior occurred
+2026-12-23 22:16:39 - user_steps - INFO - Duplicate User - 'duplicateUser20261223221630_658868' - created successfully
+2026-12-23 22:16:46 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261223221630_658868'
+2026-12-23 22:16:46 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261223221630_658868
+2026-12-23 22:16:59 - user_steps - INFO - User - 'SBI_120261223221651_815000' - created successfully
+2026-12-23 22:16:59 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261223221651_815000
+2026-12-23 22:17:12 - user_steps - ERROR - Function: verify_error_msg_without_data - Failed to verify error message for user creation without mandatory fields for the user - 'None'. Reason: Failed to create the user - 'None' or unexpected behavior occurred
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\user_steps.py", line 139, in verify_error_msg_without_data
+    raise AssertionError(msg)
+AssertionError: Failed to create the user - 'None' or unexpected behavior occurred
+2026-12-23 22:41:51 - user_steps - INFO - User - 'SBI_120261223224143_642805' - created successfully
+2026-12-23 22:41:51 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261223224143_642805
+2026-12-23 22:42:04 - user_steps - INFO - User - 'SBI_120261223224156_596761' - created successfully
+2026-12-23 22:42:04 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261223224156_596761
+2026-12-23 22:43:29 - user_steps - INFO - User - 'SBI_120261223224320_918877' - created successfully
+2026-12-23 22:43:29 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261223224320_918877
+2026-12-23 22:43:42 - user_steps - INFO - User - 'SBI_120261223224334_677875' - created successfully
+2026-12-23 22:43:42 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261223224334_677875
+2026-12-23 22:45:29 - user_steps - INFO - User 'user120261223224521_829747' created successfully
+2026-12-23 22:45:42 - user_steps - INFO - User 'user220261223224535_265257' created successfully
+2026-12-23 22:46:58 - user_steps - INFO - User 'user620261223224637_839218' created successfully
+2026-12-23 22:46:58 - user_steps - INFO - User 'user520261223224643_762071' created successfully
+2026-12-23 22:46:58 - user_steps - INFO - User 'user120261223224637_826482' created successfully
+2026-12-23 22:47:08 - user_steps - ERROR - Function: create_multiple_users - Failed to create user 'user420261223224637_822631'. Reason: Function: user_creation - Failed to create user 'user420261223224637_822631'. Reason: [] Error checking visibility for locator'
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 172, in get_inner_text
+    return element.inner_text()
+           ~~~~~~~~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 12631, in inner_text
+    self._sync(self._impl_obj.inner_text(timeout=to_milliseconds(timeout)))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\locator.py", line 658, in inner_text
+    return await self._frame.inner_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self._selector, strict=True, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 891, in inner_text
+    await self._channel.innerText(
+        selector=selector, strict=strict, timeout=self._timeout(timeout)
+    )
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 410, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Locator.inner_text: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("xpath=(//*[contains(@class,'msg')])[1]")
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 153, in user_creation
+    actual_text = self.ei.get_inner_text("xpath", self.message).lower()
+                  ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 175, in get_inner_text
+    raise RuntimeError(f"[{""}] Error checking visibility for locator'") from exc
+RuntimeError: [] Error checking visibility for locator'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\user_steps.py", line 174, in create_multiple_users
+    int_result = user_page.user_creation(
+        User_name,
+    ...<4 lines>...
+        create_user_scenario
+    )
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 179, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'user420261223224637_822631'. Reason: [] Error checking visibility for locator'
+2026-12-23 22:47:09 - user_steps - ERROR - Function: create_multiple_users - Failed to create user 'user320261223224637_829100'. Reason: Function: user_creation - Failed to create user 'user320261223224637_829100'. Reason: [] Error checking visibility for locator'
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 172, in get_inner_text
+    return element.inner_text()
+           ~~~~~~~~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 12631, in inner_text
+    self._sync(self._impl_obj.inner_text(timeout=to_milliseconds(timeout)))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\locator.py", line 658, in inner_text
+    return await self._frame.inner_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self._selector, strict=True, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 891, in inner_text
+    await self._channel.innerText(
+        selector=selector, strict=strict, timeout=self._timeout(timeout)
+    )
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 410, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Locator.inner_text: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("xpath=(//*[contains(@class,'msg')])[1]")
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 153, in user_creation
+    actual_text = self.ei.get_inner_text("xpath", self.message).lower()
+                  ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 175, in get_inner_text
+    raise RuntimeError(f"[{""}] Error checking visibility for locator'") from exc
+RuntimeError: [] Error checking visibility for locator'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\user_steps.py", line 174, in create_multiple_users
+    int_result = user_page.user_creation(
+        User_name,
+    ...<4 lines>...
+        create_user_scenario
+    )
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 179, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'user320261223224637_829100'. Reason: [] Error checking visibility for locator'
+2026-12-23 22:47:13 - user_steps - ERROR - Function: create_multiple_users - Failed to create user 'user220261223224637_826432'. Reason: Function: user_creation - Failed to create user 'user220261223224637_826432'. Reason: [] Error checking visibility for locator'
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 172, in get_inner_text
+    return element.inner_text()
+           ~~~~~~~~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 12631, in inner_text
+    self._sync(self._impl_obj.inner_text(timeout=to_milliseconds(timeout)))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\locator.py", line 658, in inner_text
+    return await self._frame.inner_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self._selector, strict=True, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 891, in inner_text
+    await self._channel.innerText(
+        selector=selector, strict=strict, timeout=self._timeout(timeout)
+    )
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 410, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Locator.inner_text: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("xpath=(//*[contains(@class,'msg')])[1]")
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 153, in user_creation
+    actual_text = self.ei.get_inner_text("xpath", self.message).lower()
+                  ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 175, in get_inner_text
+    raise RuntimeError(f"[{""}] Error checking visibility for locator'") from exc
+RuntimeError: [] Error checking visibility for locator'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\user_steps.py", line 174, in create_multiple_users
+    int_result = user_page.user_creation(
+        User_name,
+    ...<4 lines>...
+        create_user_scenario
+    )
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 179, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'user220261223224637_826432'. Reason: [] Error checking visibility for locator'
+2026-12-24 07:54:53 - user_steps - INFO - Duplicate User - 'duplicateUser20261224075443_852323' - created successfully
+2026-12-24 07:55:00 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261224075443_852323'
+2026-12-24 07:55:00 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261224075443_852323
+2026-12-24 07:55:14 - user_steps - INFO - User - 'SBI_120261224075506_584568' - created successfully
+2026-12-24 07:55:14 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261224075506_584568
+2026-12-24 07:55:26 - user_steps - ERROR - Function: verify_error_msg_without_data - Failed to verify error message for user creation without mandatory fields for the user - 'None'. Reason: Failed to create the user - 'None' or unexpected behavior occurred
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\user_steps.py", line 140, in verify_error_msg_without_data
+    raise AssertionError(msg)
+AssertionError: Failed to create the user - 'None' or unexpected behavior occurred
+2026-12-24 07:55:39 - user_steps - INFO - User 'user120261224075531_442062' created successfully
+2026-12-24 07:55:51 - user_steps - INFO - User 'user220261224075543_578249' created successfully
+2026-12-24 07:56:04 - user_steps - INFO - User 'user320261224075557_158147' created successfully
+2026-12-24 18:01:53 - user_steps - INFO - Duplicate User - 'duplicateUser20261224180142_974341' - created successfully
+2026-12-24 18:02:01 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261224180142_974341'
+2026-12-24 18:02:01 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261224180142_974341
+2026-12-24 18:02:16 - user_steps - INFO - User - 'SBI_120261224180207_800736' - created successfully
+2026-12-24 18:02:16 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261224180207_800736
+2026-12-24 18:02:30 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-24 18:02:30 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-24 18:02:45 - user_steps - INFO - User 'user120261224180237_063891' created successfully
+2026-12-24 18:02:59 - user_steps - INFO - User 'user220261224180251_589845' created successfully
+2026-12-24 18:03:15 - user_steps - INFO - User 'user320261224180307_125201' created successfully
+2026-12-24 20:32:05 - user_steps - INFO - Duplicate User - 'duplicateUser20261224203155_753079' - created successfully
+2026-12-24 20:32:13 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261224203155_753079'
+2026-12-24 20:32:13 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261224203155_753079
+2026-12-24 20:32:34 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-24 20:32:34 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-24 20:37:26 - user_steps - INFO - Duplicate User - 'duplicateUser20261224203716_187472' - created successfully
+2026-12-24 20:37:34 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261224203716_187472'
+2026-12-24 20:37:34 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261224203716_187472
+2026-12-24 20:37:48 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-24 20:37:48 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-24 20:52:17 - user_steps - INFO - Duplicate User - 'duplicateUser20261224205208_135168' - created successfully
+2026-12-24 20:52:24 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261224205208_135168'
+2026-12-24 20:52:24 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261224205208_135168
+2026-12-24 20:52:37 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-24 20:52:37 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-24 21:10:44 - user_steps - INFO - Duplicate User - 'duplicateUser20261224211035_998819' - created successfully
+2026-12-24 21:10:52 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261224211035_998819'
+2026-12-24 21:10:52 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261224211035_998819
+2026-12-24 21:11:01 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-24 21:11:01 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-24 21:12:54 - user_steps - INFO - Duplicate User - 'duplicateUser20261224211245_390024' - created successfully
+2026-12-24 21:13:02 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261224211245_390024'
+2026-12-24 21:13:02 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261224211245_390024
+2026-12-24 21:13:10 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-24 21:13:10 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-24 21:13:18 - user_steps - INFO - User - 'SBI_120261224211245_390024' - created successfully
+2026-12-24 21:13:18 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261224211245_390024
+2026-12-25 10:17:33 - user_steps - INFO - Duplicate User - 'duplicateUser20261225101725_143027' - created successfully
+2026-12-25 10:17:40 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261225101725_143027'
+2026-12-25 10:17:40 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261225101725_143027
+2026-12-25 10:17:48 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-25 10:17:48 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-25 10:17:55 - user_steps - INFO - User - 'SBI_120261225101725_143027' - created successfully
+2026-12-25 10:17:55 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225101725_143027
+2026-12-25 10:24:00 - user_steps - INFO - User - 'SBI_120261225102352_018311' - created successfully
+2026-12-25 10:24:00 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225102352_018311
+2026-12-25 10:24:12 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-25 10:24:12 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-25 10:24:24 - user_steps - INFO - User 'user120261225102416_514497' created successfully
+2026-12-25 10:24:36 - user_steps - INFO - User 'user220261225102429_188540' created successfully
+2026-12-25 10:24:49 - user_steps - INFO - User 'user320261225102441_495495' created successfully
+2026-12-25 10:27:18 - user_steps - INFO - User - 'SBI_120261225102710_281067' - created successfully
+2026-12-25 10:27:18 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225102710_281067
+2026-12-25 10:27:30 - user_steps - INFO - Duplicate User - 'duplicateUser20261225102723_066476' - created successfully
+2026-12-25 10:27:38 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261225102723_066476'
+2026-12-25 10:27:38 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261225102723_066476
+2026-12-25 10:27:50 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-25 10:27:50 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-25 10:28:03 - user_steps - INFO - User 'user120261225102755_285191' created successfully
+2026-12-25 10:28:16 - user_steps - INFO - User 'user220261225102808_551762' created successfully
+2026-12-25 10:28:28 - user_steps - INFO - User 'user320261225102820_585783' created successfully
+2026-12-25 10:45:16 - user_steps - ERROR - Function: create_multiple_users - Failed to create user. Reason: list indices must be integers or slices, not str
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\user_steps.py", line 221, in create_multiple_users
+    username = row["Username"] + timestamp
+               ~~~^^^^^^^^^^^^
+TypeError: list indices must be integers or slices, not str
+2026-12-25 10:47:17 - user_steps - INFO - User 'Username20261225104709_689113' created successfully
+2026-12-25 10:47:24 - user_steps - INFO - User 'USS_120261225104709_689113' created successfully
+2026-12-25 10:47:32 - user_steps - INFO - User 'USS_220261225104709_689113' created successfully
+2026-12-25 10:47:39 - user_steps - INFO - User 'USS_320261225104709_689113' created successfully
+2026-12-25 10:48:38 - user_steps - INFO - User 'Username20261225104831_142754' created successfully
+2026-12-25 10:48:46 - user_steps - INFO - User 'USS_120261225104831_142754' created successfully
+2026-12-25 10:48:53 - user_steps - INFO - User 'USS_220261225104831_142754' created successfully
+2026-12-25 10:49:01 - user_steps - INFO - User 'USS_320261225104831_142754' created successfully
+2026-12-25 10:52:22 - user_steps - INFO - User 'Username20261225105212_596143' created successfully
+2026-12-25 10:52:31 - user_steps - INFO - User 'USS_120261225105212_596143' created successfully
+2026-12-25 10:52:41 - user_steps - INFO - User 'USS_220261225105212_596143' created successfully
+2026-12-25 10:52:50 - user_steps - INFO - User 'USS_320261225105212_596143' created successfully
+2026-12-25 10:53:35 - user_steps - INFO - User 'Username20261225105325_393747' created successfully
+2026-12-25 10:53:44 - user_steps - INFO - User 'USS_1_20261225105325_393747' created successfully
+2026-12-25 10:53:53 - user_steps - INFO - User 'USS_2_20261225105325_393747' created successfully
+2026-12-25 10:54:03 - user_steps - INFO - User 'USS_3_20261225105325_393747' created successfully
+2026-12-25 11:40:31 - user_steps - INFO - User 'Username20261225114022_166060' created successfully
+2026-12-25 11:40:41 - user_steps - INFO - User 'USS_1_20261225114022_166060' created successfully
+2026-12-25 11:40:50 - user_steps - INFO - User 'USS_2_20261225114022_166060' created successfully
+2026-12-25 11:41:00 - user_steps - INFO - User 'USS_3_20261225114022_166060' created successfully
+2026-12-25 12:31:37 - user_steps - INFO - User - 'SBI_120261225123127_167221' - created successfully
+2026-12-25 12:31:37 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225123127_167221
+2026-12-25 12:31:52 - user_steps - INFO - Duplicate User - 'duplicateUser20261225123142_410392' - created successfully
+2026-12-25 12:32:01 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261225123142_410392'
+2026-12-25 12:32:01 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261225123142_410392
+2026-12-25 12:32:13 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-25 12:32:13 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-25 12:32:27 - user_steps - INFO - User 'user120261225123218_019397' created successfully
+2026-12-25 12:32:41 - user_steps - INFO - User 'user220261225123232_008036' created successfully
+2026-12-25 12:32:55 - user_steps - INFO - User 'user320261225123246_195651' created successfully
+2026-12-25 12:33:00 - user_steps - ERROR - Function: create_multiple_users - Failed to create user. Reason: name 'timestamp' is not defined
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\user_steps.py", line 220, in create_multiple_users
+    username = row[0] + timestamp
+                        ^^^^^^^^^
+NameError: name 'timestamp' is not defined
+2026-12-25 12:38:43 - user_steps - INFO - User - 'SBI_120261225123832_989635' - created successfully
+2026-12-25 12:38:43 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225123832_989635
+2026-12-25 12:38:57 - user_steps - INFO - Duplicate User - 'duplicateUser20261225123847_616287' - created successfully
+2026-12-25 12:39:06 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261225123847_616287'
+2026-12-25 12:39:06 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261225123847_616287
+2026-12-25 12:39:18 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-25 12:39:18 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-25 12:39:32 - user_steps - INFO - User 'user120261225123923_228702' created successfully
+2026-12-25 12:39:46 - user_steps - INFO - User 'user220261225123937_212148' created successfully
+2026-12-25 12:40:00 - user_steps - INFO - User 'user320261225123951_351742' created successfully
+2026-12-25 12:40:15 - user_steps - INFO - User 'Username20261225124005_341576' created successfully
+2026-12-25 12:40:24 - user_steps - INFO - User 'USS_1_20261225124005_341576' created successfully
+2026-12-25 12:40:33 - user_steps - INFO - User 'USS_2_20261225124005_341576' created successfully
+2026-12-25 12:40:43 - user_steps - INFO - User 'USS_3_20261225124005_341576' created successfully
+2026-12-25 12:45:09 - user_steps - INFO - User - 'SBI_120261225124459_968810' - created successfully
+2026-12-25 12:45:09 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225124459_968810
+2026-12-25 12:45:49 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-25 12:45:49 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-25 12:45:50 - user_steps - INFO - User - 'SBI_120261225124539_413927' - created successfully
+2026-12-25 12:45:50 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225124539_413927
+2026-12-25 12:45:51 - user_steps - INFO - User 'user220261225124541_682096' created successfully
+2026-12-25 12:46:05 - user_steps - INFO - User 'user120261225124555_957017' created successfully
+2026-12-25 12:46:06 - user_steps - INFO - Duplicate User - 'duplicateUser20261225124556_311791' - created successfully
+2026-12-25 12:46:07 - user_steps - INFO - User 'user320261225124557_909240' created successfully
+2026-12-25 12:46:16 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261225124556_311791'
+2026-12-25 12:46:16 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261225124556_311791
+2026-12-25 12:46:21 - user_steps - INFO - User 'USS_1_20261225124611_623958' created successfully
+2026-12-25 12:46:30 - user_steps - INFO - User - 'SBI_120261225124620_569291' - created successfully
+2026-12-25 12:46:30 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225124620_569291
+2026-12-25 12:46:30 - user_steps - INFO - User 'USS_2_20261225124611_623958' created successfully
+2026-12-25 12:46:40 - user_steps - INFO - User 'USS_3_20261225124611_623958' created successfully
+2026-12-25 20:56:15 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-25 20:56:15 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-25 20:56:16 - user_steps - INFO - User 'USS_1_20261225205603_777139' created successfully
+2026-12-25 20:56:18 - user_steps - INFO - User 'user220261225205608_678584' created successfully
+2026-12-25 20:56:19 - user_steps - INFO - User - 'SBI_120261225205608_678557' - created successfully
+2026-12-25 20:56:19 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225205608_678557
+2026-12-25 20:56:26 - user_steps - INFO - User 'USS_2_20261225205603_777139' created successfully
+2026-12-25 20:56:31 - user_steps - INFO - User 'user120261225205620_677156' created successfully
+2026-12-25 20:56:36 - user_steps - INFO - User 'USS_3_20261225205603_777139' created successfully
+2026-12-25 20:56:37 - user_steps - INFO - Duplicate User - 'duplicateUser20261225205626_978409' - created successfully
+2026-12-25 20:56:39 - user_steps - INFO - User 'user320261225205630_002142' created successfully
+2026-12-25 20:56:47 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261225205626_978409'
+2026-12-25 20:56:47 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261225205626_978409
+2026-12-25 20:56:47 - user_steps - INFO - User - 'SBI_120261225205637_028629' - created successfully
+2026-12-25 20:56:47 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225205637_028629
+2026-12-25 20:56:52 - user_steps - INFO - User - 'SBI_120261225205641_539837' - created successfully
+2026-12-25 20:56:52 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225205641_539837
+2026-12-25 20:56:55 - user_steps - INFO - Duplicate User - 'duplicateUser20261225205644_757422' - created successfully
+2026-12-25 20:57:00 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-25 20:57:00 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-25 20:57:02 - user_steps - INFO - User 'user120261225205652_605614' created successfully
+2026-12-25 20:57:05 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261225205644_757422'
+2026-12-25 20:57:05 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261225205644_757422
+2026-12-25 20:57:07 - user_steps - INFO - User 'user220261225205657_717745' created successfully
+2026-12-25 20:57:16 - user_steps - INFO - User 'USS_1_20261225205706_444556' created successfully
+2026-12-25 20:57:18 - user_steps - INFO - User - 'SBI_120261225205707_853211' - created successfully
+2026-12-25 20:57:18 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225205707_853211
+2026-12-25 20:57:21 - user_steps - INFO - User 'user320261225205710_895302' created successfully
+2026-12-25 20:57:23 - user_steps - INFO - User - 'SBI_120261225205713_265906' - created successfully
+2026-12-25 20:57:23 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225205713_265906
+2026-12-25 20:57:26 - user_steps - INFO - User 'USS_2_20261225205706_444556' created successfully
+2026-12-25 20:57:32 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-25 20:57:32 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-25 20:57:36 - user_steps - INFO - User 'USS_3_20261225205706_444556' created successfully
+2026-12-25 20:57:37 - user_steps - INFO - User 'user120261225205726_656228' created successfully
+2026-12-25 20:57:40 - user_steps - INFO - User 'user220261225205730_061415' created successfully
+2026-12-25 20:57:47 - user_steps - INFO - User 'user320261225205737_401990' created successfully
+2026-12-25 20:57:51 - user_steps - INFO - Duplicate User - 'duplicateUser20261225205741_341725' - created successfully
+2026-12-25 20:57:52 - user_steps - INFO - User 'USS_1_20261225205742_836286' created successfully
+2026-12-25 20:57:55 - user_steps - INFO - User - 'SBI_120261225205745_799888' - created successfully
+2026-12-25 20:57:55 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225205745_799888
+2026-12-25 20:58:00 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261225205741_341725'
+2026-12-25 20:58:00 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261225205741_341725
+2026-12-25 20:58:02 - user_steps - INFO - User 'USS_2_20261225205742_836286' created successfully
+2026-12-25 20:58:11 - user_steps - INFO - User 'USS_3_20261225205742_836286' created successfully
+2026-12-25 21:11:34 - user_steps - INFO - User 'user220261225211122_923217' created successfully
+2026-12-25 21:11:34 - user_steps - INFO - User 'user220261225211122_950091' created successfully
+2026-12-25 21:11:36 - user_steps - INFO - User - 'SBI_120261225211122_878610' - created successfully
+2026-12-25 21:11:36 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225211122_878610
+2026-12-25 21:11:36 - user_steps - INFO - User - 'SBI_120261225211122_989216' - created successfully
+2026-12-25 21:11:36 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225211122_989216
+2026-12-25 21:11:50 - user_steps - ERROR - Function: duplicate_user - Failed to verify duplicate user creation for user - 'duplicateUser20261225211144_645995'. Reason: Function: user_creation - Failed to create user 'duplicateUser20261225211144_645995'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: Username field is not visible after clicking Add New User.
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 50, in add_new_user
+    raise AssertionError("Username field is not visible after clicking Add New User.")
+AssertionError: Username field is not visible after clicking Add New User.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 143, in user_creation
+    UserPage.add_new_user(self)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 60, in add_new_user
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: add_new_user - Failed to open Add New User form. Reason: Username field is not visible after clicking Add New User.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\orders_steps.py", line 79, in duplicate_user
+    int_result = user_page.user_creation(Username, Password, access_level, FirstName, LastName,
+                                         create_user_scenario)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 181, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'duplicateUser20261225211144_645995'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: Username field is not visible after clicking Add New User.
+2026-12-25 21:11:55 - user_steps - INFO - User 'user320261225211142_122158' created successfully
+2026-12-25 21:11:55 - user_steps - INFO - Duplicate User - 'duplicateUser20261225211144_643544' - created successfully
+2026-12-25 21:12:05 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261225211144_643544'
+2026-12-25 21:12:05 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261225211144_643544
+2026-12-25 21:12:07 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-25 21:12:07 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-25 21:12:11 - user_steps - INFO - User 'USS_1_20261225211201_187845' created successfully
+2026-12-25 21:12:17 - user_steps - ERROR - Function: verify_error_msg_without_data - Failed to verify error message for user creation without mandatory fields for the user - 'None'. Reason: Function: user_creation - Failed to create user 'None'. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 206, in wait_for_page_timeout
+    self.page.wait_for_timeout(int(time_out)*1000)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 21670, in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\page.py", line 1602, in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 1184, in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 153, in user_creation
+    self.ei.wait_for_page_timeout(2)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 209, in wait_for_page_timeout
+    raise RuntimeError(f"[{""}] Unexpected error during page load.Details {str(e)}") from e
+RuntimeError: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\orders_steps.py", line 136, in verify_error_msg_without_data
+    int_result = user_page.user_creation(Username,Password,access_level,FirstName,LastName,create_user_scenario)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 181, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'None'. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+2026-12-25 21:12:20 - user_steps - INFO - User 'USS_2_20261225211201_187845' created successfully
+2026-12-25 21:12:21 - user_steps - ERROR - Function: create_multiple_users - Failed to create user 'USS_3_20261225211201_187845'. Reason: Function: user_creation - Failed to create user 'USS_3_20261225211201_187845'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 206, in wait_for_page_timeout
+    self.page.wait_for_timeout(int(time_out)*1000)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 21670, in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\page.py", line 1602, in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 1184, in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 38, in add_new_user
+    self.ei.wait_for_page_timeout(3)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 209, in wait_for_page_timeout
+    raise RuntimeError(f"[{""}] Unexpected error during page load.Details {str(e)}") from e
+RuntimeError: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 143, in user_creation
+    UserPage.add_new_user(self)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 60, in add_new_user
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\orders_steps.py", line 235, in create_multiple_users
+    int_result = user_page.user_creation(
+        User_name,
+    ...<4 lines>...
+        create_user_scenario
+    )
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 181, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'USS_3_20261225211201_187845'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+2026-12-25 21:12:25 - user_steps - ERROR - Function: create_multiple_users - Failed to create user 'user320261225211142_376296'. Reason: Function: user_creation - Failed to create user 'user320261225211142_376296'. Reason: [] Error checking visibility for locator'
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 172, in get_inner_text
+    return element.inner_text()
+           ~~~~~~~~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 12631, in inner_text
+    self._sync(self._impl_obj.inner_text(timeout=to_milliseconds(timeout)))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\locator.py", line 658, in inner_text
+    return await self._frame.inner_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self._selector, strict=True, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 891, in inner_text
+    await self._channel.innerText(
+        selector=selector, strict=strict, timeout=self._timeout(timeout)
+    )
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 410, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Locator.inner_text: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("xpath=(//*[contains(@class,'msg')])[1]")
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 155, in user_creation
+    actual_text = self.ei.get_inner_text("xpath", self.message).lower()
+                  ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 175, in get_inner_text
+    raise RuntimeError(f"[{""}] Error checking visibility for locator'") from exc
+RuntimeError: [] Error checking visibility for locator'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\orders_steps.py", line 179, in create_multiple_users
+    int_result = user_page.user_creation(
+        User_name,
+    ...<4 lines>...
+        create_user_scenario
+    )
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 181, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'user320261225211142_376296'. Reason: [] Error checking visibility for locator'
+2026-12-25 21:12:27 - user_steps - ERROR - Function: create_multiple_users - Failed to create user 'user120261225211223_398117'. Reason: Function: user_creation - Failed to create user 'user120261225211223_398117'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 206, in wait_for_page_timeout
+    self.page.wait_for_timeout(int(time_out)*1000)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 21670, in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\page.py", line 1602, in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 1184, in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 47, in add_new_user
+    self.ei.wait_for_page_timeout(2)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 209, in wait_for_page_timeout
+    raise RuntimeError(f"[{""}] Unexpected error during page load.Details {str(e)}") from e
+RuntimeError: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 143, in user_creation
+    UserPage.add_new_user(self)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 60, in add_new_user
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\orders_steps.py", line 179, in create_multiple_users
+    int_result = user_page.user_creation(
+        User_name,
+    ...<4 lines>...
+        create_user_scenario
+    )
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 181, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'user120261225211223_398117'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+2026-12-25 21:12:27 - user_steps - ERROR - Function: duplicate_user - Failed to verify duplicate user creation for user - 'duplicateUser20261225211225_334623'. Reason: Function: user_creation - Failed to create user 'duplicateUser20261225211225_334623'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 206, in wait_for_page_timeout
+    self.page.wait_for_timeout(int(time_out)*1000)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 21670, in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\page.py", line 1602, in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 1184, in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 38, in add_new_user
+    self.ei.wait_for_page_timeout(3)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 209, in wait_for_page_timeout
+    raise RuntimeError(f"[{""}] Unexpected error during page load.Details {str(e)}") from e
+RuntimeError: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 143, in user_creation
+    UserPage.add_new_user(self)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 60, in add_new_user
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\orders_steps.py", line 79, in duplicate_user
+    int_result = user_page.user_creation(Username, Password, access_level, FirstName, LastName,
+                                         create_user_scenario)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 181, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'duplicateUser20261225211225_334623'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+2026-12-25 21:12:45 - user_steps - INFO - User 'USS_1_20261225211234_897835' created successfully
+2026-12-25 21:12:47 - user_steps - ERROR - Function: create_multiple_users - Failed to create user 'user120261225211244_927812'. Reason: Function: user_creation - Failed to create user 'user120261225211244_927812'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 206, in wait_for_page_timeout
+    self.page.wait_for_timeout(int(time_out)*1000)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 21670, in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\page.py", line 1602, in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 1184, in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 38, in add_new_user
+    self.ei.wait_for_page_timeout(3)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 209, in wait_for_page_timeout
+    raise RuntimeError(f"[{""}] Unexpected error during page load.Details {str(e)}") from e
+RuntimeError: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 143, in user_creation
+    UserPage.add_new_user(self)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 60, in add_new_user
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\orders_steps.py", line 179, in create_multiple_users
+    int_result = user_page.user_creation(
+        User_name,
+    ...<4 lines>...
+        create_user_scenario
+    )
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 181, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'user120261225211244_927812'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+2026-12-25 21:12:55 - user_steps - INFO - User 'USS_2_20261225211234_897835' created successfully
+2026-12-25 21:13:01 - user_steps - ERROR - Function: create_multiple_users - Failed to create user 'USS_1_20261225211253_702587'. Reason: Function: user_creation - Failed to create user 'USS_1_20261225211253_702587'. Reason: Function: specify_personal_information - Failed to enter personal information. Reason: Function-'enter_text'-Failed to enter the text '[name='firstName']' into textbox '[name='firstName']'.Reason: Locator.fill: Target page, context or browser has been closed
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 72, in enter_text
+    ElementInteractions.get_locator(self,locator_type, locator_value, **kwargs).fill(input_value)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 11846, in fill
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.fill(
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        )
+        ^
+    )
+    ^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\locator.py", line 354, in fill
+    return await self._frame.fill(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 724, in fill
+    return await self._channel.fill(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Locator.fill: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 109, in specify_personal_information
+    self.ei.enter_text("css", self.firstname, firstname)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 79, in enter_text
+    raise RuntimeError(error_msg) from exe
+RuntimeError: Function-'enter_text'-Failed to enter the text '[name='firstName']' into textbox '[name='firstName']'.Reason: Locator.fill: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 149, in user_creation
+    UserPage.specify_personal_information(self,firstname, lastname)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 123, in specify_personal_information
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: specify_personal_information - Failed to enter personal information. Reason: Function-'enter_text'-Failed to enter the text '[name='firstName']' into textbox '[name='firstName']'.Reason: Locator.fill: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\products_steps.py", line 235, in create_multiple_users
+    int_result = user_page.user_creation(
+        User_name,
+    ...<4 lines>...
+        create_user_scenario
+    )
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 181, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'USS_1_20261225211253_702587'. Reason: Function: specify_personal_information - Failed to enter personal information. Reason: Function-'enter_text'-Failed to enter the text '[name='firstName']' into textbox '[name='firstName']'.Reason: Locator.fill: Target page, context or browser has been closed
+2026-12-25 21:13:05 - user_steps - INFO - User 'USS_3_20261225211234_897835' created successfully
+2026-12-25 21:13:08 - user_steps - ERROR - Function: verify_error_msg_without_data - Failed to verify error message for user creation without mandatory fields for the user - 'None'. Reason: Function: user_creation - Failed to create user 'None'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: Function-'is_visible'-Failed to visible element [value='Add New User'] on the page.Reason: Locator.is_visible: Target page, context or browser has been closed
+Call log:
+    - checking visibility of locator("[value='Add New User']")
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 137, in is_visible
+    element_visible = ElementInteractions.get_locator(self,locator_type, locator_value , **kwargs).is_visible()
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 12869, in is_visible
+    self._sync(self._impl_obj.is_visible(timeout=to_milliseconds(timeout)))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\locator.py", line 695, in is_visible
+    return await self._frame.is_visible(self._selector, strict=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 997, in is_visible
+    await self._channel.isVisible(
+        selector=selector, strict=strict, timeout=NO_TIMEOUT
+    )
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 410, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Locator.is_visible: Target page, context or browser has been closed
+Call log:
+    - checking visibility of locator("[value='Add New User']")
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 41, in add_new_user
+    if not self.ei.is_visible("css", self.add_new_user):
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 145, in is_visible
+    raise RuntimeError(error_msg) from exe
+RuntimeError: Function-'is_visible'-Failed to visible element [value='Add New User'] on the page.Reason: Locator.is_visible: Target page, context or browser has been closed
+Call log:
+    - checking visibility of locator("[value='Add New User']")
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 143, in user_creation
+    UserPage.add_new_user(self)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 60, in add_new_user
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: add_new_user - Failed to open Add New User form. Reason: Function-'is_visible'-Failed to visible element [value='Add New User'] on the page.Reason: Locator.is_visible: Target page, context or browser has been closed
+Call log:
+    - checking visibility of locator("[value='Add New User']")
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\products_steps.py", line 136, in verify_error_msg_without_data
+    int_result = user_page.user_creation(Username,Password,access_level,FirstName,LastName,create_user_scenario)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 181, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'None'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: Function-'is_visible'-Failed to visible element [value='Add New User'] on the page.Reason: Locator.is_visible: Target page, context or browser has been closed
+Call log:
+    - checking visibility of locator("[value='Add New User']")
+
+2026-12-25 21:13:13 - user_steps - ERROR - Function: create_user_with_mandatory_fields - Failed to create the user - 'SBI_120261225211312_848408'. Reason: Function: user_creation - Failed to create user 'SBI_120261225211312_848408'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 206, in wait_for_page_timeout
+    self.page.wait_for_timeout(int(time_out)*1000)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 21670, in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\page.py", line 1602, in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 1184, in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 38, in add_new_user
+    self.ei.wait_for_page_timeout(3)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 209, in wait_for_page_timeout
+    raise RuntimeError(f"[{""}] Unexpected error during page load.Details {str(e)}") from e
+RuntimeError: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 143, in user_creation
+    UserPage.add_new_user(self)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 60, in add_new_user
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\orders_steps.py", line 288, in create_user_with_mandatory_fields
+    int_result = user_page.user_creation(Username,Password,access_level,FirstName,LastName,create_user_scenario)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 181, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'SBI_120261225211312_848408'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+2026-12-25 21:13:36 - user_steps - INFO - User 'user120261225211325_236889' created successfully
+2026-12-25 21:13:38 - user_steps - ERROR - Function: verify_error_msg_without_data - Failed to verify error message for user creation without mandatory fields for the user - 'None'. Reason: Function: user_creation - Failed to create user 'None'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 206, in wait_for_page_timeout
+    self.page.wait_for_timeout(int(time_out)*1000)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 21670, in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\page.py", line 1602, in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 1184, in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 38, in add_new_user
+    self.ei.wait_for_page_timeout(3)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 209, in wait_for_page_timeout
+    raise RuntimeError(f"[{""}] Unexpected error during page load.Details {str(e)}") from e
+RuntimeError: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 143, in user_creation
+    UserPage.add_new_user(self)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 60, in add_new_user
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\products_steps.py", line 136, in verify_error_msg_without_data
+    int_result = user_page.user_creation(Username,Password,access_level,FirstName,LastName,create_user_scenario)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 181, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'None'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+2026-12-25 21:13:51 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-25 21:13:51 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-25 21:13:56 - user_steps - INFO - User 'user120261225211345_838663' created successfully
+2026-12-25 21:13:56 - user_steps - INFO - User 'user220261225211345_891428' created successfully
+2026-12-25 21:13:59 - user_steps - INFO - Duplicate User - 'duplicateUser20261225211349_145329' - created successfully
+2026-12-25 21:14:01 - user_steps - ERROR - Function: create_multiple_users - Failed to create user 'None'. Reason: Function: navigate_to_module - Error in Navigation - Reason: [] Error checking visibility for locator'
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 157, in get_attribute
+    return element.get_attribute(attribute_name)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 12004, in get_attribute
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.get_attribute(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            name=name, timeout=to_milliseconds(timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\locator.py", line 626, in get_attribute
+    return await self._frame.get_attribute(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self._selector, name=name, strict=True, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 916, in get_attribute
+    await self._channel.getAttribute(
+    ...<4 lines>...
+    )
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 410, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Locator.get_attribute: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("//*[text()='Users']")
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\common_page.py", line 118, in navigate_to_module
+    parent_link = self.ei.get_attribute("xpath", obj_parent_menu, "href")
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 160, in get_attribute
+    raise RuntimeError(f"[{""}] Error checking visibility for locator'") from exc
+RuntimeError: [] Error checking visibility for locator'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\user_steps.py", line 221, in create_multiple_users
+    common_page.navigate_to_module("Users", None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\common_page.py", line 139, in navigate_to_module
+    raise RuntimeError(error_msg) from exc
+RuntimeError: Function: navigate_to_module - Error in Navigation - Reason: [] Error checking visibility for locator'
+2026-12-25 21:14:11 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261225211349_145329'
+2026-12-25 21:14:11 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261225211349_145329
+2026-12-25 21:14:11 - user_steps - ERROR - Function: create_user_with_mandatory_fields - Failed to create the user - 'SBI_120261225211406_461641'. Reason: Function: user_creation - Failed to create user 'SBI_120261225211406_461641'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 206, in wait_for_page_timeout
+    self.page.wait_for_timeout(int(time_out)*1000)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 21670, in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\page.py", line 1602, in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 1184, in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 47, in add_new_user
+    self.ei.wait_for_page_timeout(2)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 209, in wait_for_page_timeout
+    raise RuntimeError(f"[{""}] Unexpected error during page load.Details {str(e)}") from e
+RuntimeError: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 143, in user_creation
+    UserPage.add_new_user(self)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 60, in add_new_user
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\user_steps.py", line 37, in create_user_with_mandatory_fields
+    int_result = user_page.user_creation(Username,Password,access_level,FirstName,LastName,create_user_scenario)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 181, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'SBI_120261225211406_461641'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+2026-12-25 21:14:14 - user_steps - INFO - User 'user320261225211404_364848' created successfully
+2026-12-25 21:14:23 - user_steps - ERROR - Function: create_multiple_users - Failed to create user 'user120261225211422_405102'. Reason: Function: user_creation - Failed to create user 'user120261225211422_405102'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 206, in wait_for_page_timeout
+    self.page.wait_for_timeout(int(time_out)*1000)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 21670, in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\page.py", line 1602, in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 1184, in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 38, in add_new_user
+    self.ei.wait_for_page_timeout(3)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 209, in wait_for_page_timeout
+    raise RuntimeError(f"[{""}] Unexpected error during page load.Details {str(e)}") from e
+RuntimeError: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 143, in user_creation
+    UserPage.add_new_user(self)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 60, in add_new_user
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\user_steps.py", line 179, in create_multiple_users
+    int_result = user_page.user_creation(
+        User_name,
+    ...<4 lines>...
+        create_user_scenario
+    )
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 181, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'user120261225211422_405102'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+2026-12-25 21:14:43 - user_steps - ERROR - Function: create_multiple_users - Failed to create user 'user120261225211440_928487'. Reason: Function: user_creation - Failed to create user 'user120261225211440_928487'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 206, in wait_for_page_timeout
+    self.page.wait_for_timeout(int(time_out)*1000)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 21670, in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\page.py", line 1602, in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 1184, in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 38, in add_new_user
+    self.ei.wait_for_page_timeout(3)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 209, in wait_for_page_timeout
+    raise RuntimeError(f"[{""}] Unexpected error during page load.Details {str(e)}") from e
+RuntimeError: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 143, in user_creation
+    UserPage.add_new_user(self)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 60, in add_new_user
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\user_steps.py", line 179, in create_multiple_users
+    int_result = user_page.user_creation(
+        User_name,
+    ...<4 lines>...
+        create_user_scenario
+    )
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 181, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'user120261225211440_928487'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+2026-12-25 21:14:44 - user_steps - ERROR - Function: verify_error_msg_without_data - Failed to verify error message for user creation without mandatory fields for the user - 'None'. Reason: Function: user_creation - Failed to create user 'None'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 206, in wait_for_page_timeout
+    self.page.wait_for_timeout(int(time_out)*1000)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 21670, in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\page.py", line 1602, in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 1184, in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 47, in add_new_user
+    self.ei.wait_for_page_timeout(2)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 209, in wait_for_page_timeout
+    raise RuntimeError(f"[{""}] Unexpected error during page load.Details {str(e)}") from e
+RuntimeError: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 143, in user_creation
+    UserPage.add_new_user(self)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 60, in add_new_user
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\user_steps.py", line 136, in verify_error_msg_without_data
+    int_result = user_page.user_creation(Username,Password,access_level,FirstName,LastName,create_user_scenario)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 181, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'None'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+2026-12-25 21:15:00 - user_steps - INFO - User 'USS_1_20261225211450_850699' created successfully
+2026-12-25 21:15:02 - user_steps - ERROR - Function: create_multiple_users - Failed to create user 'USS_2_20261225211450_850699'. Reason: Function: user_creation - Failed to create user 'USS_2_20261225211450_850699'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 206, in wait_for_page_timeout
+    self.page.wait_for_timeout(int(time_out)*1000)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 21670, in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\page.py", line 1602, in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\frame.py", line 1184, in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 38, in add_new_user
+    self.ei.wait_for_page_timeout(3)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\utilites\element_interactions.py", line 209, in wait_for_page_timeout
+    raise RuntimeError(f"[{""}] Unexpected error during page load.Details {str(e)}") from e
+RuntimeError: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 143, in user_creation
+    UserPage.add_new_user(self)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 60, in add_new_user
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\FRAMEWORK\Python_Playwright_BDD\step_definitions\user_steps.py", line 235, in create_multiple_users
+    int_result = user_page.user_creation(
+        User_name,
+    ...<4 lines>...
+        create_user_scenario
+    )
+  File "E:\FRAMEWORK\Python_Playwright_BDD\page_objects\user_page.py", line 181, in user_creation
+    raise RuntimeError(error_msg) from e
+RuntimeError: Function: user_creation - Failed to create user 'USS_2_20261225211450_850699'. Reason: Function: add_new_user - Failed to open Add New User form. Reason: [] Unexpected error during page load.Details Page.wait_for_timeout: Target page, context or browser has been closed
+2026-12-25 21:18:21 - user_steps - INFO - User - 'SBI_120261225211810_918054' - created successfully
+2026-12-25 21:18:21 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225211810_918054
+2026-12-25 21:18:30 - user_steps - INFO - Duplicate User - 'duplicateUser20261225211821_355436' - created successfully
+2026-12-25 21:18:40 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261225211821_355436'
+2026-12-25 21:18:40 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261225211821_355436
+2026-12-25 21:18:47 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-25 21:18:47 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-25 21:19:47 - user_steps - INFO - User - 'SBI_120261225211937_766267' - created successfully
+2026-12-25 21:19:47 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225211937_766267
+2026-12-25 21:19:57 - user_steps - INFO - Duplicate User - 'duplicateUser20261225211947_715939' - created successfully
+2026-12-25 21:20:06 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261225211947_715939'
+2026-12-25 21:20:06 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261225211947_715939
+2026-12-25 21:20:13 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-25 21:20:13 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-25 21:20:21 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-25 21:20:21 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-25 21:20:57 - user_steps - INFO - User - 'SBI_120261225212047_152836' - created successfully
+2026-12-25 21:20:57 - user_steps - INFO - Function: create_user_with_mandatory_fields - Successfully Created the user - SBI_120261225212047_152836
+2026-12-25 21:21:04 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-25 21:21:04 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-25 21:21:11 - user_steps - INFO - User - 'None' - creation failed as expected due to missing mandatory fields
+2026-12-25 21:21:11 - user_steps - INFO - Function: verify_error_msg_without_data - Successfully verified error message for user creation without mandatory fields for the user - None
+2026-12-25 21:21:21 - user_steps - INFO - Duplicate User - 'duplicateUser20261225212111_986933' - created successfully
+2026-12-25 21:21:31 - user_steps - INFO - Duplicate user creation is verified successfully for Duplicate User - 'duplicateUser20261225212111_986933'
+2026-12-25 21:21:31 - user_steps - INFO - Function: duplicate_user - Successfully verified duplicate user creation for the user - duplicateUser20261225212111_986933
