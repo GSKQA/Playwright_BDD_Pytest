@@ -2788,3 +2788,110 @@ RuntimeError: [] Unexpected error during page load.Details Page.wait_for_load_st
 2026-12-25 21:21:15 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
 2026-12-25 21:21:15 - common_page - INFO - Function: navigate_to_module successfully completed navigation
 2026-12-25 21:21:31 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 12:12:43 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 12:12:44 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 12:12:44 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 12:12:54 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 12:12:59 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 12:12:59 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 12:12:59 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 12:13:09 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 12:13:09 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 12:13:17 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 12:13:17 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 12:13:27 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 12:13:27 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 12:13:44 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 12:13:49 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 12:13:49 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 12:13:49 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 12:13:57 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 12:14:01 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 12:14:03 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 12:14:03 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 12:14:17 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 12:14:22 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 12:14:22 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 12:14:22 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 12:14:32 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 12:14:37 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 12:14:37 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 12:14:37 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 12:14:47 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 12:14:51 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 12:14:52 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 12:14:52 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 12:15:20 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 12:15:25 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 12:15:26 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 12:15:26 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 12:15:35 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 13:26:50 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 13:26:50 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 13:26:50 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 13:27:00 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 13:27:00 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 13:27:08 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 13:27:08 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 13:29:53 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 13:29:53 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 13:29:53 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 13:31:23 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 13:31:24 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 13:31:24 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 13:31:34 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 13:32:05 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 13:32:06 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 13:32:06 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 13:32:16 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 13:32:35 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 13:32:35 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 13:32:35 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 13:32:45 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 13:32:46 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 13:33:19 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 13:33:20 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 13:33:20 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 13:33:29 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 13:33:31 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 13:33:31 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 13:33:31 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 13:42:48 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 17:12:39 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 17:12:41 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 17:12:41 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 17:12:42 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 17:12:42 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 17:12:43 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 17:12:43 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 17:12:43 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 17:12:43 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 17:12:43 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 17:12:43 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 17:12:43 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 17:12:53 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 17:12:54 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 17:12:57 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 17:12:59 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 17:12:59 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 17:12:59 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 17:13:01 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 17:13:01 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 17:13:01 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 17:13:03 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 17:13:04 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 17:13:04 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 17:13:11 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 17:13:11 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 17:13:14 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 17:13:14 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 17:13:14 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 17:13:19 - common_page - INFO - Function: login_to_application - Login action completed successfully.
+2026-12-26 17:13:19 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 17:13:19 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 17:13:21 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 17:13:21 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 17:13:29 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.
+2026-12-26 17:13:32 - common_page - INFO - sub_menu is not present in parent menu //*[text()='Users']
+2026-12-26 17:13:32 - common_page - INFO - Function: navigate_to_module successfully completed navigation
+2026-12-26 17:13:48 - common_page - INFO - Function: logout_from_application - Logout action completed successfully.

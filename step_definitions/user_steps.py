@@ -9,10 +9,10 @@ from utilites import mis_functions as mf
 
 logger = log.setup_logger("user_steps")
 
-#@when(parsers.parse("create user with mandatory fields"))
 @when("create user with mandatory fields")
 def create_user_with_mandatory_fields(page):
     """
+    #@when(parsers.parse("create user with mandatory fields"))
     ************************************************************
     Author: Nagaraju B
     Creation Date: Oct 2026

@@ -2449,3 +2449,209 @@ RuntimeError: Function: add_new_user - Failed to open Add New User form. Reason:
 2026-12-25 21:21:28 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
 2026-12-25 21:21:31 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'duplicateUser20261225212111_986933'.
 2026-12-25 21:21:31 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 12:12:44 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 12:12:49 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 12:12:51 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'SBI_120261226121243_829140'.
+2026-12-26 12:12:52 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 12:12:54 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'SBI_120261226121243_829140'.
+2026-12-26 12:12:54 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 12:12:59 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 12:13:05 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 12:13:07 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'SBI_120261226121259_742067'.
+2026-12-26 12:13:07 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 12:13:09 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'SBI_120261226121259_742067'.
+2026-12-26 12:13:09 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 12:13:09 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 12:13:14 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 12:13:16 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'None'.
+2026-12-26 12:13:16 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 12:13:17 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 12:13:22 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 12:13:24 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'None'.
+2026-12-26 12:13:24 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 12:13:24 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 12:13:30 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 12:13:32 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'duplicateUser20261226121324_670668'.
+2026-12-26 12:13:32 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 12:13:34 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'duplicateUser20261226121324_670668'.
+2026-12-26 12:13:34 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 12:13:34 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 12:13:39 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 12:13:41 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'duplicateUser20261226121324_670668'.
+2026-12-26 12:13:41 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 12:13:44 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'duplicateUser20261226121324_670668'.
+2026-12-26 12:13:44 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 12:13:49 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 12:13:54 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 12:13:57 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'None'.
+2026-12-26 12:13:57 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 12:14:03 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 12:14:10 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 12:14:12 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'user120261226121401_836977'.
+2026-12-26 12:14:12 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 12:14:16 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'user120261226121401_836977'.
+2026-12-26 12:14:16 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 12:14:22 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 12:14:27 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 12:14:29 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'user220261226121422_286239'.
+2026-12-26 12:14:30 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 12:14:32 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'user220261226121422_286239'.
+2026-12-26 12:14:32 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 12:14:37 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 12:14:42 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 12:14:44 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'user320261226121437_068880'.
+2026-12-26 12:14:44 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 12:14:46 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'user320261226121437_068880'.
+2026-12-26 12:14:46 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 12:14:52 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 12:14:57 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 12:14:59 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'USS_1_20261226121451_914419'.
+2026-12-26 12:14:59 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 12:15:01 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'USS_1_20261226121451_914419'.
+2026-12-26 12:15:01 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 12:15:01 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 12:15:06 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 12:15:09 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'USS_2_20261226121451_914419'.
+2026-12-26 12:15:09 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 12:15:11 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'USS_2_20261226121451_914419'.
+2026-12-26 12:15:11 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 12:15:11 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 12:15:16 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 12:15:18 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'USS_3_20261226121451_914419'.
+2026-12-26 12:15:18 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 12:15:20 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'USS_3_20261226121451_914419'.
+2026-12-26 12:15:20 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 12:15:26 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 12:15:31 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 12:15:33 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'SBI_120261226121525_781428'.
+2026-12-26 12:15:33 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 12:15:35 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'SBI_120261226121525_781428'.
+2026-12-26 12:15:35 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 13:26:51 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 13:26:56 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 13:26:58 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'SBI_120261226132650_733212'.
+2026-12-26 13:26:58 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 13:27:00 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'SBI_120261226132650_733212'.
+2026-12-26 13:27:00 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 13:27:00 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 13:27:05 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 13:27:08 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'None'.
+2026-12-26 13:27:08 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 13:27:08 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 13:27:13 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 13:27:15 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'None'.
+2026-12-26 13:27:15 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 13:29:54 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 13:29:59 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 13:30:01 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'SBI_120261226132953_639580'.
+2026-12-26 13:30:01 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 13:30:03 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'SBI_120261226132953_639580'.
+2026-12-26 13:30:03 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 13:31:24 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 13:31:29 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 13:31:31 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'SBI_120261226133124_004803'.
+2026-12-26 13:31:31 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 13:31:34 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'SBI_120261226133124_004803'.
+2026-12-26 13:31:34 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 13:32:06 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 13:32:11 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 13:32:13 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'SBI_120261226133205_984846'.
+2026-12-26 13:32:13 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 13:32:15 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'SBI_120261226133205_984846'.
+2026-12-26 13:32:15 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 13:32:36 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 13:32:41 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 13:32:43 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'SBI_120261226133235_623471'.
+2026-12-26 13:32:43 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 13:32:45 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'SBI_120261226133235_623471'.
+2026-12-26 13:32:45 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 13:33:20 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 13:33:25 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 13:33:27 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'SBI_120261226133319_882721'.
+2026-12-26 13:33:27 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 13:33:29 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'SBI_120261226133319_882721'.
+2026-12-26 13:33:29 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 13:33:31 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 13:33:36 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 13:33:38 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'SBI_120261226133331_063218'.
+2026-12-26 13:33:38 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 13:33:40 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'SBI_120261226133331_063218'.
+2026-12-26 13:33:40 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 17:12:43 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 17:12:43 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 17:12:46 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 17:12:46 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 17:12:48 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 17:12:49 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 17:12:50 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'user220261226171242_563952'.
+2026-12-26 17:12:50 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 17:12:51 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'USS_1_20261226171243_587316'.
+2026-12-26 17:12:51 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 17:12:52 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 17:12:52 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 17:12:53 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'user220261226171242_563952'.
+2026-12-26 17:12:53 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 17:12:53 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'USS_1_20261226171243_587316'.
+2026-12-26 17:12:53 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 17:12:53 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 17:12:54 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'SBI_120261226171239_873347'.
+2026-12-26 17:12:54 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 17:12:54 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'None'.
+2026-12-26 17:12:54 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 17:12:56 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'SBI_120261226171239_873347'.
+2026-12-26 17:12:56 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 17:12:59 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 17:12:59 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 17:13:01 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'USS_2_20261226171243_587316'.
+2026-12-26 17:13:01 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 17:13:01 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 17:13:04 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 17:13:04 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'USS_2_20261226171243_587316'.
+2026-12-26 17:13:04 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 17:13:04 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 17:13:06 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 17:13:07 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 17:13:08 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'user320261226171259_555684'.
+2026-12-26 17:13:08 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 17:13:09 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'user120261226171301_385565'.
+2026-12-26 17:13:09 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 17:13:09 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 17:13:09 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 17:13:10 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'user320261226171259_555684'.
+2026-12-26 17:13:10 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 17:13:11 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'user120261226171301_385565'.
+2026-12-26 17:13:11 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 17:13:11 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'SBI_120261226171303_955235'.
+2026-12-26 17:13:11 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'USS_3_20261226171243_587316'.
+2026-12-26 17:13:11 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 17:13:11 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 17:13:14 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'SBI_120261226171303_955235'.
+2026-12-26 17:13:14 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 17:13:14 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 17:13:14 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'USS_3_20261226171243_587316'.
+2026-12-26 17:13:14 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 17:13:19 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 17:13:19 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 17:13:21 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'None'.
+2026-12-26 17:13:21 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 17:13:21 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 17:13:25 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 17:13:27 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 17:13:27 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'SBI_120261226171319_234507'.
+2026-12-26 17:13:27 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 17:13:29 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'None'.
+2026-12-26 17:13:29 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 17:13:29 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 17:13:29 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'SBI_120261226171319_234507'.
+2026-12-26 17:13:29 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 17:13:34 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 17:13:36 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'duplicateUser20261226171329_279725'.
+2026-12-26 17:13:36 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 17:13:39 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'duplicateUser20261226171329_279725'.
+2026-12-26 17:13:39 - user_page - INFO - Finished-user_creation-Function
+2026-12-26 17:13:39 - user_page - INFO - Staring-user_creation-Function
+2026-12-26 17:13:44 - user_page - INFO - Function: add_new_user - Successfully opened Add New User form.
+2026-12-26 17:13:46 - user_page - INFO - Function: specify_login_information - Successfully entered login information for user 'duplicateUser20261226171329_279725'.
+2026-12-26 17:13:46 - user_page - INFO - Function: specify_personal_information - Successfully entered personal information.
+2026-12-26 17:13:48 - user_page - INFO - Function: user_creation - Successfully completed user  functionality 'duplicateUser20261226171329_279725'.
+2026-12-26 17:13:48 - user_page - INFO - Finished-user_creation-Function
